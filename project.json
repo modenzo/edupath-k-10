@@ -1,0 +1,26 @@
+{
+  "overview": "A modern, premium K-10 education platform where students from Prep to Matric can learn Math, English, Science, and Computer. Features 9 pages with glassmorphism design, dark/light mode, class filtering, interactive quizzes, notes, video lessons, and smooth animations — built like a real educational startup.",
+  "features": [
+    "9-page education platform (Home, Classes, Subjects, Notes, Videos, Quiz, About, Contact, Login)",
+    "Class filtering system from Prep to Matric (K-10)",
+    "Interactive MCQ quiz with real-time score tracking and grade display",
+    "Glassmorphism UI with dark/light mode toggle",
+    "Smooth Framer Motion animations and scroll-triggered effects",
+    "Search bar for filtering notes and video lessons",
+    "Sticky responsive navbar with mobile hamburger menu",
+    "Student testimonials, team section, and platform statistics",
+    "Newsletter subscription UI and social media footer"
+  ],
+  "category": "education",
+  "tags": [
+    "education",
+    "k-10",
+    "learning",
+    "quiz",
+    "notes",
+    "glassmorphism",
+    "dark-mode",
+    "responsive"
+  ],
+  "last_updated": "2026-04-10T07:00:39.955Z"
+}
